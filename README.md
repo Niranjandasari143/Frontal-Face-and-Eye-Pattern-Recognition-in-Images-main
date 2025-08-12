@@ -34,7 +34,7 @@ It has applications in **security surveillance, facial recognition systems, emot
 1. **Clone this repository**
 
 ```bash
-git clone https://github.com/chinthavamsidharreddy/Frontal-Face-and-Eye-Pattern-Recognition-in-Images
+git clone https://github.com/Niranjandasari143/Frontal-Face-and-Eye-Pattern-Recognition-in-Images
 cd face-eye-emotion-recognition
 ```
 
